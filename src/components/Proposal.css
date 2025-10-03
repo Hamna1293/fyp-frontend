@@ -1,0 +1,28 @@
+.proposal {
+    background: #7373ab;
+    padding: 60px;
+    border-radius: 14px;
+    max-width: 850px;
+    margin: 40px auto;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  }
+  
+  .proposal h2 {
+    color: #000206;
+    margin-bottom: 25px;
+    font-size: 28px;
+  }
+  
+  .proposal p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+  }
+  
+  .proposal ul {
+    margin-top: 20px;
+    list-style: square;
+    padding-left: 20px;
+    color: #222;
+  }
+  

@@ -1,0 +1,45 @@
+.about {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #afcbe6, #f2f4f6);
+    border-radius: 12px;
+  }
+  
+  .about h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #9480b5;
+  }
+  
+  .about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+  }
+  
+  .about-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 40px 0;
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    background: rgb(179, 177, 187);
+    padding: 25px;
+    border-radius: 14px;
+    min-width: 200px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    font-weight: bold;
+    color: #080c0e;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+  

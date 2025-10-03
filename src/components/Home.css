@@ -1,0 +1,38 @@
+.home {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #bcb4cb, #71579c);
+    color: white;
+    min-height: 80vh;
+  }
+  
+  .hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    font-weight: 700;
+  }
+  
+  .hero p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 30px;
+  }
+  
+  .explore-btn {
+    background: #ffdd57;
+    color: #222;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+  }
+  
+  .explore-btn:hover {
+    background: #ffc107;
+    transform: scale(1.05);
+  }
+  
